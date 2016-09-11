@@ -1,0 +1,6 @@
+### It won't launch! `NoClassDefFoundError`
+```
+Exception: java.lang.NoClassDefFoundError thrown from the UncaughtExceptionHandler in thread "main"
+```
+- If you get this crash report, copy your natives into the same folder as the .jar and launch from within the folder (Read the `README.md` file for where to find and copy natives from)
+- If that doesn't work, set `java.library.path` when launching (`java -Djava.library.path="path/to/natives" -jar path/to/jar`)
