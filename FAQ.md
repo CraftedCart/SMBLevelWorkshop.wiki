@@ -9,3 +9,7 @@ Exception: java.lang.NoClassDefFoundError thrown from the UncaughtExceptionHandl
 
 Make sure you triangulate your mesh before exporting it  
 Eg: In Blender - In the export OBJ dialog, check triangulate faces in the bottom right
+
+### Why have all of the buttons disappeared?
+
+You pressed F1. Press F1 again.
