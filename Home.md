@@ -1,3 +1,3 @@
 Welcome to the SMB Level Workshop wiki!
 
-![SMB Level Workshop](http://i.imgur.com/GWSLPnv.png)
+![SMB Level Workshop](https://github.com/CraftedCart/SMBLevelWorkshop/blob/master/screenshots/01.png)
