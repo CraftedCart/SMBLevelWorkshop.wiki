@@ -8,3 +8,7 @@ Exception: java.lang.NoClassDefFoundError thrown from the UncaughtExceptionHandl
 ### Why have all of the buttons disappeared?
 
 You pressed F1. Press F1 again.
+
+### When I imported my OBJ model, it was completely black!
+
+You need to texture your model.
