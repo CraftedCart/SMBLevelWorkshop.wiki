@@ -27,6 +27,7 @@ java -Djava.library.path=. -jar="smblevelworkshop-x.y.z.jar"</code></pre>
 <p>
 	Being able to see a stage is nice, but what't the point if you can't add any goals, bananas or the like.
 	Go ahead and click on a placeable to add in the top left. It will be added at the position <code>0, 0, 0</code>.
+You can also add a placeable by duplicating an existing one using Ctrl D / Cmd D.
 </p>
 
 <h4>Selecting placeables</h4>
@@ -97,7 +98,7 @@ java -Djava.library.path=. -jar="smblevelworkshop-x.y.z.jar"</code></pre>
 	Certain assets have different types. For example, a goal can be blue, green or red. Simply select your goal (or goals), and select the type using the properties panel on the right.
 </p>
 
-<h4>Exporting a config file</h4>
+<h4>Exporting</h4>
 <p>
-	Exporting a config file is as simple as clicking the export button. Run it through a converter, patch your ISO and have fun with your new custom level.
+	Exporting an LZ for SMB 1 or SMB 2 is done by clicking the export button, and choosing the game version you want to modify. Make sure to export the compressed LZ if you with to directly patch the game. You can also export an smbcnv config and create the LZ using other tools if you wish.
 </p>
