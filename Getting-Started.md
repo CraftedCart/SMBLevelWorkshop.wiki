@@ -75,7 +75,7 @@ You can also add a placeable by duplicating an existing one using Ctrl D / Cmd D
 	</tr>
 	<tr>
 		<td>U</td>
-		<td>Constrain to the X, Y and Z axis evenly (Useful for scaling)</td>
+		<td>Constrain to the X, Y and Z axis uniformly (Useful for scaling)</td>
 	</tr>
 </table>
 
